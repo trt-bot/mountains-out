@@ -189,7 +189,7 @@ document.addEventListener("DOMContentLoaded", () => {
         // Generate grid
         for(let i=1; i<=28; i++) {
             const ds = document.createElement("div");
-            ds.className = `h-8 rounded flex items-center justify-center font-mono text-xs cursor-pointer border ${i === 14 ? 'border-clay text-clay font-bold' : 'border-moss/5 text-charcoal/80'} transition-colors`;
+            ds.className = `h-8 rounded flex items-center justify-center font-mono text-xs cursor-pointer border ${i === 14 ? 'border-plasma text-plasma font-bold' : 'border-void/5 text-graphite/80'} transition-colors`;
             ds.textContent = i;
             if (i === 14) ds.id = "target-date";
             calGrid.appendChild(ds);
@@ -220,7 +220,7 @@ document.addEventListener("DOMContentLoaded", () => {
                   ease: "power2.inOut"
               })
               .to(cursor, { scale: 0.8, duration: 0.1, yoyo: true, repeat: 1 }) // click
-              .to(targetDate, { backgroundColor: 'rgb(204 88 51 / 0.1)', duration: 0.3 }, "-=0.1") // Highlight target
+              .to(targetDate, { backgroundColor: 'rgb(123 97 255 / 0.1)', duration: 0.3 }, "-=0.1") // Highlight target
               .to(cursor, {
                   x: sRect.left - gRect.left + sRect.width/2 - 10,
                   y: sRect.top - gRect.top + sRect.height/2 - 10,
@@ -229,9 +229,9 @@ document.addEventListener("DOMContentLoaded", () => {
                   delay: 0.3
               })
               .to(cursor, { scale: 0.8, duration: 0.1, yoyo: true, repeat: 1 }) // click save
-              .to(saveBtn, { backgroundColor: '#CC5833', color: '#F2F0E9', duration: 0.2 }, "-=0.2")
+              .to(saveBtn, { backgroundColor: '#7B61FF', color: '#F0EFF4', duration: 0.2 }, "-=0.2")
               .to(cursor, { opacity: 0, y: "+=20", duration: 0.5, delay: 0.5 })
-              .to(saveBtn, { backgroundColor: 'transparent', color: '#2E4036', duration: 0.5 }, "+=0.5")
+              .to(saveBtn, { backgroundColor: 'transparent', color: '#0A0A14', duration: 0.5 }, "+=0.5")
               .to(targetDate, { backgroundColor: 'transparent', duration: 0.5 }, "-=0.5");
         }
         

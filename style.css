@@ -45,20 +45,20 @@ html, body {
 }
 
 .nav-scrolled {
-  background-color: rgba(242, 240, 233, 0.85); /* Cream with opacity */
+  background-color: rgba(240, 239, 244, 0.85); /* Ghost with opacity */
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  color: #2E4036 !important; /* Moss */
-  border: 1px solid rgba(46, 64, 54, 0.1);
+  color: #0A0A14 !important; /* Void */
+  border: 1px solid rgba(10, 10, 20, 0.1);
   box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
 }
 
 .nav-scrolled a {
-  color: #2E4036 !important;
+  color: #0A0A14 !important;
 }
 
 .nav-transparent {
   background-color: transparent;
-  color: #F2F0E9 !important; /* Cream */
+  color: #F0EFF4 !important; /* Cream */
   border: 1px solid transparent;
 }

@@ -8,7 +8,7 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?css2?family=Cormorant+Garamond:ital,wght@1,600&family=IBM+Plex+Mono:wght@400;600&family=Outfit:wght@300;500;700&family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?css2?family=Fira+Code:wght@400;600&family=Instrument+Serif:ital@0;1&family=Sora:wght@300;500;700&display=swap" rel="stylesheet">
     
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -17,16 +17,16 @@
             theme: {
                 extend: {
                     colors: {
-                        moss: '#2E4036',
-                        clay: '#CC5833',
-                        cream: '#F2F0E9',
-                        charcoal: '#1A1A1A',
-                        background: '#F2F0E9'
+                        void: '#0A0A14',
+                        plasma: '#7B61FF',
+                        ghost: '#F0EFF4',
+                        graphite: '#18181B',
+                        background: '#F0EFF4'
                     },
                     fontFamily: {
-                        sans: ['"Plus Jakarta Sans"', '"Outfit"', 'sans-serif'],
-                        drama: ['"Cormorant Garamond"', 'serif'],
-                        mono: ['"IBM Plex Mono"', 'monospace'],
+                        sans: ['"Sora"', 'sans-serif'],
+                        drama: ['"Instrument Serif"', 'serif'],
+                        mono: ['"Fira Code"', 'monospace'],
                     }
                 }
             }
@@ -38,7 +38,7 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 </head>
-<body class="bg-background text-charcoal font-sans antialiased overflow-x-hidden selection:bg-clay selection:text-cream">
+<body class="bg-background text-graphite font-sans antialiased overflow-x-hidden selection:bg-plasma selection:text-ghost">
     <!-- Global Noise Overlay -->
     <svg class="pointer-events-none fixed top-0 w-full h-full opacity-5 z-50">
         <filter id="noiseFilter">
@@ -48,14 +48,14 @@
     </svg>
 
     <!-- A. NAVBAR -->
-    <nav id="navbar" class="fixed top-6 left-1/2 -translate-x-1/2 w-[90%] max-w-4xl z-40 rounded-full px-6 py-4 flex justify-between items-center transition-all duration-500 text-cream">
+    <nav id="navbar" class="fixed top-6 left-1/2 -translate-x-1/2 w-[90%] max-w-4xl z-40 rounded-full px-6 py-4 flex justify-between items-center transition-all duration-500 text-ghost">
         <div class="font-bold text-xl tracking-tight">Mountain's Out</div>
         <div class="hidden md:flex gap-8 items-center text-sm font-medium">
             <a href="#features" class="hover:-translate-y-[1px] transition-transform text-inherit">Features</a>
             <a href="#protocol" class="hover:-translate-y-[1px] transition-transform text-inherit">Protocol</a>
             <a href="#community" class="hover:-translate-y-[1px] transition-transform text-inherit">Community</a>
         </div>
-        <a href="mailto:tom@blackdiamond.farm" class="btn-magnetic bg-clay text-cream px-5 py-2 rounded-full text-sm font-bold relative overflow-hidden group border border-transparent">
+        <a href="mailto:tom@blackdiamond.farm" class="btn-magnetic bg-plasma text-ghost px-5 py-2 rounded-full text-sm font-bold relative overflow-hidden group border border-transparent">
             <span class="relative z-10 flex items-center gap-2">Contact <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
             <span class="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-in-out z-0"></span>
         </a>
@@ -65,22 +65,22 @@
     <header class="relative w-full h-[100dvh] flex items-end">
         <!-- Background Image -->
         <div class="absolute inset-0 w-full h-full">
-            <img src="https://images.unsplash.com/photo-1549427027-e4bb4417730e?q=80&w=2938&auto=format&fit=crop" alt="Mount Rainier Landscape" class="w-full h-full object-cover">
-            <div class="absolute inset-0 bg-gradient-to-t from-charcoal via-moss/60 to-black/30"></div>
+            <img src="https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=2938&auto=format&fit=crop" alt="Mount Rainier Landscape" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-graphite via-void/60 to-black/30"></div>
         </div>
 
         <div class="relative z-10 w-full px-6 md:px-16 pb-24 md:pb-32 max-w-7xl mx-auto">
-            <h1 class="text-cream" id="hero-title">
-                <span class="hero-word block font-sans font-bold text-3xl md:text-5xl lg:text-7xl uppercase tracking-tight opacity-0 translate-y-10">Build the</span>
-                <span class="hero-word block font-drama italic text-7xl md:text-9xl lg:text-[11rem] leading-[0.8] pr-4 mt-2 opacity-0 translate-y-10">Community.</span>
+            <h1 class="text-ghost" id="hero-title">
+                <span class="hero-word block font-sans font-bold text-3xl md:text-5xl lg:text-7xl uppercase tracking-tight opacity-0 translate-y-10">Network beyond</span>
+                <span class="hero-word block font-drama italic text-7xl md:text-9xl lg:text-[11rem] leading-[0.8] pr-4 mt-2 opacity-0 translate-y-10">Boundaries.</span>
             </h1>
-            <p class="hero-sub font-sans text-cream/80 max-w-md mt-8 text-lg opacity-0 translate-y-10">
+            <p class="hero-sub font-sans text-ghost/80 max-w-md mt-8 text-lg opacity-0 translate-y-10">
                 Connecting artisans, builders, creators, farmers, and craftsmen from Black Diamond, Enumclaw, Buckley, and the surrounding mountain areas.
             </p>
             <div class="hero-cta mt-10 opacity-0 translate-y-10 flex gap-4">
-                <a href="#community" class="btn-magnetic bg-clay text-cream px-8 py-4 rounded-full font-bold inline-flex items-center gap-2 group relative overflow-hidden">
+                <a href="#community" class="btn-magnetic bg-plasma text-ghost px-8 py-4 rounded-full font-bold inline-flex items-center gap-2 group relative overflow-hidden">
                     <span class="relative z-10 inline-block group-hover:-translate-y-10 transition-transform duration-300">Join the List</span>
-                    <span class="absolute inset-0 hidden items-center justify-center translate-y-10 group-hover:translate-y-0 text-charcoal bg-cream z-20 transition-all duration-300 font-bold px-8 py-4 !flex">Join the List</span>
+                    <span class="absolute inset-0 hidden items-center justify-center translate-y-10 group-hover:translate-y-0 text-graphite bg-ghost z-20 transition-all duration-300 font-bold px-8 py-4 !flex">Join the List</span>
                 </a>
             </div>
         </div>
@@ -91,23 +91,23 @@
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
             
             <!-- Card 1: Diagnostic Shuffler (Annual Festival) -->
-            <div class="feature-card bg-white rounded-[2rem] p-8 shadow-sm border border-moss/10 h-[26rem] flex flex-col justify-between relative overflow-hidden">
+            <div class="feature-card bg-white rounded-[2rem] p-8 shadow-sm border border-void/10 h-[26rem] flex flex-col justify-between relative overflow-hidden">
                 <div>
-                    <h3 class="font-sans font-bold text-2xl mb-2 text-moss">The Annual Festival</h3>
-                    <p class="text-charcoal/70 text-sm">Building awareness and a strong local community.</p>
+                    <h3 class="font-sans font-bold text-2xl mb-2 text-void">The Annual Festival</h3>
+                    <p class="text-graphite/70 text-sm">Building awareness and a strong local community.</p>
                 </div>
                 <!-- Shuffler UI Details -->
                 <div class="relative h-48 mt-8 flex justify-center items-end pb-4">
                     <div id="shuffler-container" class="relative w-full h-full">
-                        <div class="shuffler-card absolute bottom-0 left-4 right-4 h-24 bg-moss rounded-2xl shadow-lg border border-cream/20 flex flex-col justify-center px-6 text-cream z-30 transition-all duration-500" data-index="0">
+                        <div class="shuffler-card absolute bottom-0 left-4 right-4 h-24 bg-void rounded-2xl shadow-lg border border-ghost/20 flex flex-col justify-center px-6 text-ghost z-30 transition-all duration-500" data-index="0">
                             <span class="font-mono text-xs opacity-70">Focus 01</span>
                             <span class="font-bold">Connect Artisans</span>
                         </div>
-                        <div class="shuffler-card absolute bottom-4 left-6 right-6 h-24 bg-moss/90 rounded-2xl shadow-md border border-cream/10 flex flex-col justify-center px-6 text-cream z-20 scale-95 transition-all duration-500" data-index="1">
+                        <div class="shuffler-card absolute bottom-4 left-6 right-6 h-24 bg-void/90 rounded-2xl shadow-md border border-ghost/10 flex flex-col justify-center px-6 text-ghost z-20 scale-95 transition-all duration-500" data-index="1">
                             <span class="font-mono text-xs opacity-70">Focus 02</span>
                             <span class="font-bold">Showcase Craft</span>
                         </div>
-                        <div class="shuffler-card absolute bottom-8 left-8 right-8 h-24 bg-moss/80 rounded-2xl shadow-sm border border-cream/5 flex flex-col justify-center px-6 text-cream z-10 scale-90 transition-all duration-500" data-index="2">
+                        <div class="shuffler-card absolute bottom-8 left-8 right-8 h-24 bg-void/80 rounded-2xl shadow-sm border border-ghost/5 flex flex-col justify-center px-6 text-ghost z-10 scale-90 transition-all duration-500" data-index="2">
                             <span class="font-mono text-xs opacity-70">Focus 03</span>
                             <span class="font-bold">Build Awareness</span>
                         </div>
@@ -116,49 +116,49 @@
             </div>
 
             <!-- Card 2: Telemetry Typewriter (Networks of Doers) -->
-            <div class="feature-card bg-moss rounded-[2rem] p-8 shadow-sm border border-moss/20 h-[26rem] flex flex-col justify-between text-cream">
+            <div class="feature-card bg-void rounded-[2rem] p-8 shadow-sm border border-void/20 h-[26rem] flex flex-col justify-between text-ghost">
                 <div>
                     <div class="flex items-center gap-2 mb-4">
-                        <div class="w-2 h-2 rounded-full bg-clay animate-pulse"></div>
-                        <span class="font-mono text-xs uppercase tracking-wider text-clay">Live Feed</span>
+                        <div class="w-2 h-2 rounded-full bg-plasma animate-pulse"></div>
+                        <span class="font-mono text-xs uppercase tracking-wider text-plasma">Live Feed</span>
                     </div>
                     <h3 class="font-sans font-bold text-2xl mb-2">Networks of Doers</h3>
-                    <p class="text-cream/70 text-sm">Teach others, create, and build together.</p>
+                    <p class="text-ghost/70 text-sm">Teach others, create, and build together.</p>
                 </div>
-                <div class="bg-charcoal/50 rounded-xl p-6 font-mono text-sm leading-relaxed min-h-[140px] border border-white/5 relative">
-                    <span id="typewriter-text" class="text-cream/90"></span><span class="inline-block w-2 bg-clay ml-1 animate-pulse h-4 align-middle"></span>
+                <div class="bg-graphite/50 rounded-xl p-6 font-mono text-sm leading-relaxed min-h-[140px] border border-white/5 relative">
+                    <span id="typewriter-text" class="text-ghost/90"></span><span class="inline-block w-2 bg-plasma ml-1 animate-pulse h-4 align-middle"></span>
                 </div>
             </div>
 
             <!-- Card 3: Cursor Protocol Scheduler (Mentorship & Events) -->
-            <div class="feature-card bg-white rounded-[2rem] p-8 shadow-sm border border-moss/10 h-[26rem] flex flex-col justify-between overflow-hidden relative">
+            <div class="feature-card bg-white rounded-[2rem] p-8 shadow-sm border border-void/10 h-[26rem] flex flex-col justify-between overflow-hidden relative">
                 <div>
-                    <h3 class="font-sans font-bold text-2xl mb-2 text-moss">Mentorships</h3>
-                    <p class="text-charcoal/70 text-sm">Opportunities for classes and get-togethers.</p>
+                    <h3 class="font-sans font-bold text-2xl mb-2 text-void">Mentorships</h3>
+                    <p class="text-graphite/70 text-sm">Opportunities for classes and get-togethers.</p>
                 </div>
                 
                 <div class="mt-8 relative">
                     <div class="grid grid-cols-7 gap-2 mb-2">
-                        <div class="text-center font-mono text-[10px] text-charcoal/50">S</div>
-                        <div class="text-center font-mono text-[10px] text-charcoal/50">M</div>
-                        <div class="text-center font-mono text-[10px] text-charcoal/50">T</div>
-                        <div class="text-center font-mono text-[10px] text-charcoal/50">W</div>
-                        <div class="text-center font-mono text-[10px] text-charcoal/50">T</div>
-                        <div class="text-center font-mono text-[10px] text-charcoal/50">F</div>
-                        <div class="text-center font-mono text-[10px] text-charcoal/50">S</div>
+                        <div class="text-center font-mono text-[10px] text-graphite/50">S</div>
+                        <div class="text-center font-mono text-[10px] text-graphite/50">M</div>
+                        <div class="text-center font-mono text-[10px] text-graphite/50">T</div>
+                        <div class="text-center font-mono text-[10px] text-graphite/50">W</div>
+                        <div class="text-center font-mono text-[10px] text-graphite/50">T</div>
+                        <div class="text-center font-mono text-[10px] text-graphite/50">F</div>
+                        <div class="text-center font-mono text-[10px] text-graphite/50">S</div>
                     </div>
                     <div class="grid grid-cols-7 gap-2" id="calendar-grid">
                         <!-- Populated by JS -->
                     </div>
                     
                     <!-- Animated Cursor SVG -->
-                    <svg id="animated-cursor" class="absolute w-5 h-5 text-charcoal z-20" style="top: -20px; left: -20px; transform: translate(0,0);" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+                    <svg id="animated-cursor" class="absolute w-5 h-5 text-graphite z-20" style="top: -20px; left: -20px; transform: translate(0,0);" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M3 3l7.07 16.97 2.51-7.39 7.39-2.51L3 3z"></path>
                         <path d="M13 13l6 6"></path>
                     </svg>
                     
                     <div class="mt-4 flex justify-end">
-                        <div id="save-btn" class="bg-background text-moss border border-moss/20 px-4 py-1.5 rounded-full text-xs font-bold transition-colors">Register</div>
+                        <div id="save-btn" class="bg-background text-void border border-void/20 px-4 py-1.5 rounded-full text-xs font-bold transition-colors">Register</div>
                     </div>
                 </div>
             </div>
@@ -167,16 +167,16 @@
     </section>
 
     <!-- D. PHILOSOPHY -->
-    <section class="relative w-full py-40 bg-charcoal overflow-hidden xl:rounded-[3rem] max-w-[96%] mx-auto my-16">
+    <section class="relative w-full py-40 bg-graphite overflow-hidden xl:rounded-[3rem] max-w-[96%] mx-auto my-16">
         <div class="absolute inset-0 opacity-20 parallax-bg">
-            <img src="https://images.unsplash.com/photo-1542401886-65d6c61de115?q=80&w=3000&auto=format&fit=crop" class="w-full h-[120%] object-cover" alt="Moss texture">
+            <img src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?q=80&w=3000&auto=format&fit=crop" class="w-full h-[120%] object-cover" alt="Moss texture">
         </div>
         <div class="relative z-10 px-6 max-w-5xl mx-auto flex flex-col items-center text-center">
-            <p class="font-sans text-cream/60 md:text-2xl mb-8 tracking-wide uppercase text-sm manifesto-line">
+            <p class="font-sans text-ghost/60 md:text-2xl mb-8 tracking-wide uppercase text-sm manifesto-line">
                 Most platforms focus on: digital isolation.
             </p>
-            <h2 class="font-drama italic text-cream text-6xl md:text-8xl manifesto-line leading-tight">
-                We focus on: <span class="text-clay not-italic block md:inline font-sans font-bold">hands-on connection.</span>
+            <h2 class="font-drama italic text-ghost text-6xl md:text-8xl manifesto-line leading-tight">
+                We focus on: <span class="text-plasma not-italic block md:inline font-sans font-bold">hands-on connection.</span>
             </h2>
         </div>
     </section>
@@ -184,60 +184,60 @@
     <!-- E. PROTOCOL -->
     <section id="protocol" class="relative w-full py-24 bg-background">
         <div class="max-w-4xl mx-auto px-6 mb-16">
-            <h2 class="font-sans font-bold text-4xl text-moss">The Framework</h2>
-            <p class="font-mono text-sm mt-4 text-charcoal/60">OUR APPROACH TO BUILDING.</p>
+            <h2 class="font-sans font-bold text-4xl text-void">The Framework</h2>
+            <p class="font-mono text-sm mt-4 text-graphite/60">OUR APPROACH TO BUILDING.</p>
         </div>
 
         <div class="relative h-[300vh]" id="protocol-container">
             <!-- Card 1 -->
-            <div class="protocol-card sticky top-32 w-[90%] max-w-4xl mx-auto bg-moss text-cream rounded-[3rem] p-10 md:p-16 mb-24 h-[60vh] min-h-[400px] flex flex-col md:flex-row shadow-2xl justify-between items-center overflow-hidden border border-cream/10 z-10" data-card="1">
+            <div class="protocol-card sticky top-32 w-[90%] max-w-4xl mx-auto bg-void text-ghost rounded-[3rem] p-10 md:p-16 mb-24 h-[60vh] min-h-[400px] flex flex-col md:flex-row shadow-2xl justify-between items-center overflow-hidden border border-ghost/10 z-10" data-card="1">
                 <div class="w-full md:w-1/2 relative z-10">
-                    <span class="font-mono text-clay mb-6 block">STEP 01</span>
+                    <span class="font-mono text-plasma mb-6 block">STEP 01</span>
                     <h3 class="font-sans font-bold text-4xl md:text-5xl mb-4">Gathering</h3>
-                    <p class="text-cream/80 text-lg">Bringing the makers of Black Diamond, Enumclaw, and Buckley together into one space. Breaking the ice and sparking ideas.</p>
+                    <p class="text-ghost/80 text-lg">Bringing the makers of Black Diamond, Enumclaw, and Buckley together into one space. Breaking the ice and sparking ideas.</p>
                 </div>
                 <div class="w-full md:w-1/2 h-full flex justify-center items-center opacity-80 pt-10 md:pt-0">
                     <svg class="protocol-svg w-64 h-64" viewBox="0 0 100 100">
-                        <circle cx="50" cy="50" r="40" fill="none" stroke="#CC5833" stroke-width="1" class="gear" stroke-dasharray="4 8" />
-                        <circle cx="50" cy="50" r="30" fill="none" stroke="#F2F0E9" stroke-width="2" />
-                        <circle cx="50" cy="50" r="20" fill="none" class="gear-reverse border-cream" stroke="#CC5833" stroke-width="1" stroke-dasharray="10 4"/>
-                        <circle cx="50" cy="50" r="10" fill="#F2F0E9" />
+                        <circle cx="50" cy="50" r="40" fill="none" stroke="#7B61FF" stroke-width="1" class="gear" stroke-dasharray="4 8" />
+                        <circle cx="50" cy="50" r="30" fill="none" stroke="#F0EFF4" stroke-width="2" />
+                        <circle cx="50" cy="50" r="20" fill="none" class="gear-reverse border-ghost" stroke="#7B61FF" stroke-width="1" stroke-dasharray="10 4"/>
+                        <circle cx="50" cy="50" r="10" fill="#F0EFF4" />
                     </svg>
                 </div>
             </div>
 
             <!-- Card 2 -->
-            <div class="protocol-card sticky top-40 w-[90%] max-w-4xl mx-auto bg-charcoal text-cream rounded-[3rem] p-10 md:p-16 mb-24 h-[60vh] min-h-[400px] flex flex-col md:flex-row shadow-2xl justify-between items-center overflow-hidden border border-white/5 z-20" data-card="2">
+            <div class="protocol-card sticky top-40 w-[90%] max-w-4xl mx-auto bg-graphite text-ghost rounded-[3rem] p-10 md:p-16 mb-24 h-[60vh] min-h-[400px] flex flex-col md:flex-row shadow-2xl justify-between items-center overflow-hidden border border-white/5 z-20" data-card="2">
                 <div class="w-full md:w-1/2 relative z-10">
-                    <span class="font-mono text-clay mb-6 block">STEP 02</span>
+                    <span class="font-mono text-plasma mb-6 block">STEP 02</span>
                     <h3 class="font-sans font-bold text-4xl md:text-5xl mb-4">Learning</h3>
-                    <p class="text-cream/80 text-lg">Knowledge is only valuable when shared. We teach each other, expanding our toolsets and mastering new crafts in the process.</p>
+                    <p class="text-ghost/80 text-lg">Knowledge is only valuable when shared. We teach each other, expanding our toolsets and mastering new crafts in the process.</p>
                 </div>
                 <div class="w-full md:w-1/2 h-full flex justify-center items-center opacity-80 pt-10 md:pt-0 relative">
                     <div class="w-full h-40 bg-white/5 rounded-2xl relative overflow-hidden flex items-center px-4 gap-2">
-                        <div class="w-2 h-2 rounded-full bg-cream/30"></div>
-                        <div class="w-2 h-2 rounded-full bg-cream/30"></div>
-                        <div class="w-2 h-2 rounded-full bg-cream/30"></div>
-                        <div class="w-2 h-2 rounded-full bg-cream/30"></div>
-                        <div class="w-2 h-2 rounded-full bg-cream/30"></div>
-                        <div class="w-2 h-2 rounded-full bg-cream/30"></div>
-                        <div class="w-2 h-2 rounded-full bg-cream/30"></div>
-                        <div class="w-2 h-2 rounded-full bg-cream/30"></div>
-                        <div class="w-2 h-2 rounded-full bg-clay shadow-[0_0_15px_#CC5833] laser-orb absolute z-10 left-0"></div>
+                        <div class="w-2 h-2 rounded-full bg-ghost/30"></div>
+                        <div class="w-2 h-2 rounded-full bg-ghost/30"></div>
+                        <div class="w-2 h-2 rounded-full bg-ghost/30"></div>
+                        <div class="w-2 h-2 rounded-full bg-ghost/30"></div>
+                        <div class="w-2 h-2 rounded-full bg-ghost/30"></div>
+                        <div class="w-2 h-2 rounded-full bg-ghost/30"></div>
+                        <div class="w-2 h-2 rounded-full bg-ghost/30"></div>
+                        <div class="w-2 h-2 rounded-full bg-ghost/30"></div>
+                        <div class="w-2 h-2 rounded-full bg-plasma shadow-[0_0_15px_#7B61FF] laser-orb absolute z-10 left-0"></div>
                     </div>
                 </div>
             </div>
 
             <!-- Card 3 -->
-            <div class="protocol-card sticky top-48 w-[90%] max-w-4xl mx-auto bg-[#eaddd1] text-charcoal rounded-[3rem] p-10 md:p-16 mb-24 h-[60vh] min-h-[400px] flex flex-col md:flex-row shadow-2xl justify-between items-center overflow-hidden border border-charcoal/10 z-30" data-card="3">
+            <div class="protocol-card sticky top-48 w-[90%] max-w-4xl mx-auto bg-[#eaddd1] text-graphite rounded-[3rem] p-10 md:p-16 mb-24 h-[60vh] min-h-[400px] flex flex-col md:flex-row shadow-2xl justify-between items-center overflow-hidden border border-graphite/10 z-30" data-card="3">
                 <div class="w-full md:w-1/2 relative z-10">
-                    <span class="font-mono text-moss mb-6 block">STEP 03</span>
+                    <span class="font-mono text-void mb-6 block">STEP 03</span>
                     <h3 class="font-sans font-bold text-4xl md:text-5xl mb-4">Collaborating</h3>
-                    <p class="text-charcoal/80 text-lg">Building projects, fostering partnerships, and taking advantage of local opportunities to elevate our collective work.</p>
+                    <p class="text-graphite/80 text-lg">Building projects, fostering partnerships, and taking advantage of local opportunities to elevate our collective work.</p>
                 </div>
                 <div class="w-full md:w-1/2 h-full flex justify-center items-center pt-10 md:pt-0">
                     <svg class="w-full h-32 pl-4" viewBox="0 0 200 50">
-                        <path d="M0,25 L30,25 L40,10 L50,40 L60,25 L100,25 L110,15 L120,35 L130,25 L200,25" fill="none" stroke="#2E4036" stroke-width="3" class="waveform" stroke-linecap="round"/>
+                        <path d="M0,25 L30,25 L40,10 L50,40 L60,25 L100,25 L110,15 L120,35 L130,25 L200,25" fill="none" stroke="#0A0A14" stroke-width="3" class="waveform" stroke-linecap="round"/>
                     </svg>
                 </div>
             </div>
@@ -247,67 +247,67 @@
     <!-- F. COMMUNITY -->
     <section id="community" class="py-32 px-6 max-w-6xl mx-auto mb-16">
         <div class="text-center max-w-2xl mx-auto mb-16">
-            <h2 class="font-drama italic text-5xl md:text-7xl mb-6 text-moss">Join the Network</h2>
-            <p class="font-sans text-charcoal/70 text-lg">Get plugged into the region's builder ecosystem. Find classes, attend events, and connect with people who make things.</p>
+            <h2 class="font-drama italic text-5xl md:text-7xl mb-6 text-void">Join the Network</h2>
+            <p class="font-sans text-graphite/70 text-lg">Get plugged into the region's builder ecosystem. Find classes, attend events, and connect with people who make things.</p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
             <!-- Tier 1 -->
-            <div class="bg-white rounded-[2rem] p-8 border border-moss/10 shadow-sm text-center">
+            <div class="bg-white rounded-[2rem] p-8 border border-void/10 shadow-sm text-center">
                 <div class="w-12 h-12 rounded-full bg-background flex items-center justify-center mx-auto mb-6">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2E4036" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A0A14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
                 </div>
-                <h3 class="font-sans font-bold text-xl mb-2 text-moss">Email List</h3>
-                <p class="text-sm text-charcoal/60 mb-8 h-12">Get notified about the Annual Festival and major updates.</p>
-                <a href="#" class="block w-full py-4 rounded-full border border-moss/20 font-bold hover:bg-background transition-colors text-moss">Subscribe</a>
+                <h3 class="font-sans font-bold text-xl mb-2 text-void">Email List</h3>
+                <p class="text-sm text-graphite/60 mb-8 h-12">Get notified about the Annual Festival and major updates.</p>
+                <a href="#" class="block w-full py-4 rounded-full border border-void/20 font-bold hover:bg-background transition-colors text-void">Subscribe</a>
             </div>
 
             <!-- Tier 2 (Highlighted) -->
-            <div class="bg-moss rounded-[2.5rem] p-10 shadow-xl text-center transform md:scale-105 relative z-10">
-                <div class="w-12 h-12 rounded-full bg-cream/10 flex items-center justify-center mx-auto mb-6">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F2F0E9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            <div class="bg-void rounded-[2.5rem] p-10 shadow-xl text-center transform md:scale-105 relative z-10">
+                <div class="w-12 h-12 rounded-full bg-ghost/10 flex items-center justify-center mx-auto mb-6">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F0EFF4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
                 </div>
-                <h3 class="font-sans font-bold text-2xl mb-2 text-cream">Facebook Group</h3>
-                <p class="text-sm text-cream/70 mb-8 h-12">Connect daily with local craftsmen and builders.</p>
-                <a href="#" class="btn-magnetic block w-full py-4 rounded-full bg-clay text-cream font-bold relative overflow-hidden group">
+                <h3 class="font-sans font-bold text-2xl mb-2 text-ghost">Facebook Group</h3>
+                <p class="text-sm text-ghost/70 mb-8 h-12">Connect daily with local craftsmen and builders.</p>
+                <a href="#" class="btn-magnetic block w-full py-4 rounded-full bg-plasma text-ghost font-bold relative overflow-hidden group">
                     <span class="relative z-10 group-hover:-translate-y-10 inline-block transition-transform duration-300">Join the Group</span>
-                    <span class="absolute inset-0 hidden items-center justify-center translate-y-10 group-hover:translate-y-0 text-charcoal bg-cream z-20 transition-all duration-300 font-bold px-8 py-4 !flex">Join the Group</span>
+                    <span class="absolute inset-0 hidden items-center justify-center translate-y-10 group-hover:translate-y-0 text-graphite bg-ghost z-20 transition-all duration-300 font-bold px-8 py-4 !flex">Join the Group</span>
                 </a>
             </div>
 
             <!-- Tier 3 -->
-            <div class="bg-white rounded-[2rem] p-8 border border-moss/10 shadow-sm text-center">
+            <div class="bg-white rounded-[2rem] p-8 border border-void/10 shadow-sm text-center">
                 <div class="w-12 h-12 rounded-full bg-background flex items-center justify-center mx-auto mb-6">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2E4036" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A0A14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
                 </div>
-                <h3 class="font-sans font-bold text-xl mb-2 text-moss">Classes & Events</h3>
-                <p class="text-sm text-charcoal/60 mb-8 h-12">Sign up for mentorships and local skill-shares.</p>
-                <a href="#" class="block w-full py-4 rounded-full border border-moss/20 font-bold hover:bg-background transition-colors text-moss">View Schedule</a>
+                <h3 class="font-sans font-bold text-xl mb-2 text-void">Classes & Events</h3>
+                <p class="text-sm text-graphite/60 mb-8 h-12">Sign up for mentorships and local skill-shares.</p>
+                <a href="#" class="block w-full py-4 rounded-full border border-void/20 font-bold hover:bg-background transition-colors text-void">View Schedule</a>
             </div>
         </div>
         
         <div class="mt-16 text-center">
-            <p class="font-mono text-sm text-charcoal/60 mb-4">Direct Contact</p>
-            <a href="mailto:tom@blackdiamond.farm" class="font-drama italic text-3xl md:text-4xl text-clay hover:opacity-80 transition-opacity">tom@blackdiamond.farm</a>
+            <p class="font-mono text-sm text-graphite/60 mb-4">Direct Contact</p>
+            <a href="mailto:tom@blackdiamond.farm" class="font-drama italic text-3xl md:text-4xl text-plasma hover:opacity-80 transition-opacity">tom@blackdiamond.farm</a>
         </div>
     </section>
 
     <!-- G. FOOTER -->
-    <footer class="bg-charcoal text-cream rounded-t-[4rem] py-16 px-6 relative z-10 w-full overflow-hidden">
+    <footer class="bg-graphite text-ghost rounded-t-[4rem] py-16 px-6 relative z-10 w-full overflow-hidden">
         <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-end gap-10">
             <div>
-                <h2 class="font-sans font-bold text-3xl mb-2 text-cream">Mountain's Out</h2>
-                <p class="font-drama italic text-xl text-cream/60">Community is the Foundation.</p>
+                <h2 class="font-sans font-bold text-3xl mb-2 text-ghost">Mountain's Out</h2>
+                <p class="font-drama italic text-xl text-ghost/60">Community is the Foundation.</p>
             </div>
             
             <div class="flex flex-col md:items-end gap-4">
                 <div class="flex items-center gap-3 bg-white/5 border border-white/10 rounded-full px-5 py-2">
                     <div class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></div>
-                    <span class="font-mono text-xs uppercase tracking-widest text-cream/70">Network Active</span>
+                    <span class="font-mono text-xs uppercase tracking-widest text-ghost/70">Network Active</span>
                 </div>
-                <div class="flex gap-6 mt-4 md:mt-0 text-sm font-mono text-cream/40">
-                    <a href="#" class="hover:text-clay transition-colors">Privacy</a>
-                    <a href="#" class="hover:text-clay transition-colors">Terms</a>
+                <div class="flex gap-6 mt-4 md:mt-0 text-sm font-mono text-ghost/40">
+                    <a href="#" class="hover:text-plasma transition-colors">Privacy</a>
+                    <a href="#" class="hover:text-plasma transition-colors">Terms</a>
                     <span>&copy; 2026 Mountain's Out</span>
                 </div>
             </div>
