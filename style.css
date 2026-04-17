@@ -1,0 +1,64 @@
+/* custom utility extensions */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+/* Magnetic effect requires transform capability */
+.btn-magnetic {
+  display: inline-block;
+  transform: translate3d(0, 0, 0); 
+  will-change: transform;
+}
+
+/* Animations */
+@keyframes spinSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.gear {
+  transform-origin: center;
+  animation: spinSlow 20s linear infinite;
+}
+
+@keyframes spinReverseFast {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+.gear-reverse {
+  transform-origin: center;
+  animation: spinReverseFast 12s linear infinite;
+}
+
+.waveform {
+  stroke-dasharray: 200;
+  stroke-dashoffset: 200;
+  animation: dash 3s ease-in-out infinite alternate;
+}
+
+@keyframes dash {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.nav-scrolled {
+  background-color: rgba(242, 240, 233, 0.85); /* Cream with opacity */
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  color: #2E4036 !important; /* Moss */
+  border: 1px solid rgba(46, 64, 54, 0.1);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+}
+
+.nav-scrolled a {
+  color: #2E4036 !important;
+}
+
+.nav-transparent {
+  background-color: transparent;
+  color: #F2F0E9 !important; /* Cream */
+  border: 1px solid transparent;
+}
